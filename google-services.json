@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "881135823456",
+    "project_id": "theringproject-c88f9",
+    "storage_bucket": "theringproject-c88f9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:881135823456:android:22cd14b0398235080cf105",
+        "android_client_info": {
+          "package_name": "com.yourcompany.ringapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "881135823456-h78stddbt98aeqcg6udms061fp73im04.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.yourcompany.ringapp",
+            "certificate_hash": "16fab15c9b490c5b8383e86c28e6f0f7d31c8598"
+          }
+        },
+        {
+          "client_id": "881135823456-1lm522h43gpq86sjire06cusruu55bg2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfwFIUIugmEalWZIkcWFFR9u_nlOFtVPM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "881135823456-1lm522h43gpq86sjire06cusruu55bg2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "881135823456-9lcl66v9at0s95b1h3kjdr8ffv8083se.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.yourcompany.ringapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
